@@ -1,11 +1,16 @@
-# RMC Members Asset Pack / Пак ассетов от участников РМК
-
+# RMC Members Asset Pack — Hearts of Iron IV GFX Resources
+<p align="center">
+  <img src="README-assets/banner.png" alt="RMC Asset Pack — Free Hearts of Iron IV GFX Assets" width="100%">
+</p>
 <div>
   <a href="https://discord.gg/KJpJbVVdEY">
     <img src="https://img.shields.io/badge/RMC_Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
   </a>
   <img src="https://img.shields.io/github/last-commit/RuthenixDev/RMC-assets-pack?style=for-the-badge&logo=github&logoColor=white&color=blue" alt="Last Commit">
   <img src="https://img.shields.io/github/v/release/RuthenixDev/RMC-assets-pack?label=Last%20Release&style=for-the-badge&logo=github&color=blue" alt="Last Release">
+  <a href="https://github.com/RuthenixDev/RMC-assets-pack/releases/latest">
+  <img src="https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release">
+</a>
 </div>
 
 🌍 *Read this in other languages: [English](#english) | [Русский](#русский)*
@@ -14,9 +19,11 @@
 
 ## English
 
-Here you can find free-to-use assets, icons, and frames created by members of **RMC** — the largest Russian-speaking modding community. You can become a part of it too: https://discord.gg/KJpJbVVdEY! <br>
+The **RMC Members Asset Pack** is a free collection of graphical resources for **Hearts of Iron IV (HOI4) modding**, created by members of RMC, one of the largest Russian-speaking HOI4 modding communities.
 
-Everything in this pack is completely free to use. Crediting the original source is optional but appreciated.
+The pack includes a wide range of assets, historical and fictional character portraits, national focus frames, icons, and other GFX resources for modders and artists.
+
+All assets are free to use. Credit is appreciated but not required.
 
 ### This pack was made possible by the efforts of these contributors:
 leonardovich337<br>
@@ -44,9 +51,11 @@ Drop a message on the RMC server in the `#gfx-чат` channel and mention `@Ruth
 
 ## Русский
 
-Здесь собраны бесплатные для использования ассеты, иконки, рамки, созданные участниками **РМК** — крупнейшего русскоязычного сообщества по моддингу. Стать его частью можешь и ты: https://discord.gg/KJpJbVVdEY! <br>
+**RMC Members Asset Pack** — бесплатная коллекция GFX-ассетов для моддинга **Hearts of Iron IV (HOI4)**, созданная участниками РМК — одного из крупнейших русскоязычных сообществ по моддингу HOI4.
 
-Всё, что есть в паке бесплатно к использованию. Указание источника по желанию.
+В паке собраны разнообразные ассеты, бюсты, рамки фокусов, иконки и другие графические ресурсы для моддеров и художников.
+
+Все материалы доступны для бесплатного использования. Указание источника приветствуется, но не является обязательным.
 
 ### Данный пак появился благодаря усилиям этих ребят:
 leonardovich337<br>
