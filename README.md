@@ -3,7 +3,7 @@
   <img src="README-assets/banner.png" alt="RMC Asset Pack — Free Hearts of Iron IV GFX Assets" width="100%">
 </p>
 <div>
-  <a href="https://discord.gg/KJpJbVVdEY">
+  <a href="https://discord.gg/56hCF3VzST">
     <img src="https://img.shields.io/badge/RMC_Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
   </a>
   <img src="https://img.shields.io/github/last-commit/RuthenixDev/RMC-assets-pack?style=for-the-badge&logo=github&logoColor=white&color=blue" alt="Last Commit">
@@ -43,7 +43,7 @@ spatula<br>
 ### Want to share your own assets? 
 Drop a message on the RMC server in the `#gfx-чат` channel and mention `@Ruthenix`.
 
-<a href="https://discord.gg/KJpJbVVdEY" class="rmc-discord-btn" target="_blank" rel="noopener">
+<a href="https://discord.gg/56hCF3VzST" class="rmc-discord-btn" target="_blank" rel="noopener">
     <img src="https://cdn.discordapp.com/icons/1283116690678485125/71117ea52d594f4c3254ca860cfc0a4b.png" alt="RMC Logo">
 </a>
 
@@ -75,6 +75,6 @@ spatula<br>
 ### Хочешь поделиться своими ассетами? 
 Напиши сообщение на сервере РМК в канале `#gfx-чат` с упоминанием `@Ruthenix`.
 
-<a href="https://discord.gg/KJpJbVVdEY" class="rmc-discord-btn" target="_blank" rel="noopener">
+<a href="https://discord.gg/56hCF3VzST" class="rmc-discord-btn" target="_blank" rel="noopener">
     <img src="https://cdn.discordapp.com/icons/1283116690678485125/71117ea52d594f4c3254ca860cfc0a4b.png" alt="RMC Logo">
 </a>
